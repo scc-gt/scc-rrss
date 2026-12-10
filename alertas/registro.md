@@ -2,3 +2,5 @@
 
 Formato: fecha de revisión | documento SAT | decisión (publicada / descartada / sin novedades)
 
+2026-12-10 | Doble factor de autenticación Agencia Virtual (publicación oficial SAT @SATGT 8 dic 2026; sin número de resolución) | pieza preparada, pendiente de aprobación
+2026-12-10 | RFV Digital fase III: trámites de vehículos en línea (mismo anuncio SAT 8 dic 2026) | descartada como pieza aparte (mismo anuncio; se menciona a Fernando)
