@@ -5,3 +5,4 @@ Formato: fecha de revisión | documento SAT | decisión (publicada / descartada 
 2026-12-10 | Doble factor de autenticación Agencia Virtual (publicación oficial SAT @SATGT 8 dic 2026; sin número de resolución) | publicada en Facebook, Instagram, LinkedIn y Perfil de Google (aprobada por Fernando)
 2026-12-10 | RFV Digital fase III: trámites de vehículos en línea (mismo anuncio SAT 8 dic 2026) | descartada como pieza aparte (mismo anuncio; se menciona a Fernando)
 2026-12-11 | sin novedades (revisados: anuncio SAT 8 dic ya registrado; RFV digital 9 dic mismo anuncio; Res. SAT-DSI-1793-2026 FEL del 11 nov, fuera de ventana)
+2026-12-14 | sin novedades (revisados: guía 2FA Agencia Virtual La Hora 13 dic, ya registrada el 10 dic; recordatorio @SATGT 13 dic ISCV 2026 «último día 30-diciembre», plazo del Decreto 19-2026 de agosto (el decreto dice 31 dic), recordatorio sin documento nuevo; correo sin boletines SAT/firmas)
